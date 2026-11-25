@@ -10,6 +10,9 @@ export const metadata: Metadata = {
     description: 'Self-hosted music streaming you truly own.',
     images: ['/media/home.webp'],
   },
+  verification: {
+    google: 'x8PTogTeQUnnt4QYJsp72_bfO-GsYkG-_KXMn36dXdw',
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
