@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tunecloud.skippingclass.xyz/sitemap.xml
