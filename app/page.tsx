@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import HomeClient from './home-client';
-
-type Lang = 'en' | 'ru';
+import { META_DESCRIPTIONS, META_TITLES, type Lang } from '@/lib/i18n';
 
 const SITE_URL = 'https://tunecloud.skippingclass.xyz';
 
@@ -19,12 +18,8 @@ export async function generateMetadata({
   const lang = resolveLang(resolved?.lang);
   const isRu = lang === 'ru';
 
-  const title = isRu
-    ? 'TuneCloud (Танклауд) — твоя музыка. Твои правила.'
-    : 'TuneCloud — Self-Hosted Music Streaming Server';
-  const description = isRu
-    ? 'TuneCloud (Танклауд) — self-hosted музыкальный сервер и стриминг для твоей коллекции. Веб-плеер, синхронная лирика, очередь и OpenSubsonic API.'
-    : 'Self-hosted personal music streaming server with modern web player, synchronized lyrics, queue management, and OpenSubsonic API compatibility.';
+  const title = META_TITLES[lang];
+  const description = META_DESCRIPTIONS[lang];
   const canonicalUrl = isRu ? `${SITE_URL}/?lang=ru` : `${SITE_URL}/`;
 
   return {
@@ -33,7 +28,7 @@ export async function generateMetadata({
     alternates: {
       canonical: canonicalUrl,
       languages: {
-        en: `${SITE_URL}/?lang=en`,
+        en: `${SITE_URL}/`,
         ru: `${SITE_URL}/?lang=ru`,
         'x-default': `${SITE_URL}/`,
       },
@@ -48,7 +43,9 @@ export async function generateMetadata({
       images: [
         {
           url: '/media/home.webp',
-          alt: isRu ? 'Интерфейс веб-плеера TuneCloud (Танклауд)' : 'TuneCloud Web Player interface',
+          alt: isRu
+            ? 'Интерфейс веб-плеера TuneCloud (Танклауд)'
+            : 'TuneCloud Web Player interface',
         },
       ],
     },

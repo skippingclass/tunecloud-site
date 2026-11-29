@@ -1,4 +1,10 @@
 User-agent: *
 Allow: /
+Disallow: /api/
+
+User-agent: Yandex
+Allow: /
+Disallow: /api/
+Clean-param: utm_source&utm_medium&utm_campaign&utm_term&utm_content&ref&fbclid&gclid&yclid /
 
 Sitemap: https://tunecloud.skippingclass.xyz/sitemap.xml
