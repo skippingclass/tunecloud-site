@@ -62,8 +62,8 @@ export function LyricsShowcase({ lang, onOpenLightbox }: LyricsShowcaseProps) {
           <InlineDemo
             label={
               lang === 'ru'
-                ? 'Not Real — демонстрация синхронных текстов'
-                : 'Synced lyrics demo: Not Real'
+                ? 'bleood — bite yoh neck — демонстрация синхронных текстов и анимированной обложки'
+                : 'Synced lyrics & animated cover demo: bleood — bite yoh neck'
             }
             lang={lang}
             onExpand={() =>
@@ -71,17 +71,17 @@ export function LyricsShowcase({ lang, onOpenLightbox }: LyricsShowcaseProps) {
                 kind: 'video',
                 src: '/media/lyrics.mp4',
                 poster: '/media/lyrics.webp',
-                title: '«Not Real» · Playboi Carti',
+                title: '«bite yoh neck» · bleood',
                 caption:
                   lang === 'ru'
-                    ? 'Синхронная лирика в реальном времени с цветами обложки.'
-                    : 'Real-time synchronized lyrics with artwork-derived ambient glow.',
+                    ? 'Синхронная лирика, анимированная обложка и живой переливающийся фон.'
+                    : 'Real-time synchronized lyrics, animated artwork, and flowing ambient background.',
               })
             }
           />
           <div className="cinema-credit">
             <AudioLines size={15} />
-            <span>«Not Real» · Playboi Carti</span>
+            <span>«bite yoh neck» · bleood</span>
             <span className="cinema-credit-tag">
               {lang === 'ru' ? 'ЗАПИСАНО В TUNECLOUD' : 'CAPTURED IN TUNECLOUD'}
             </span>

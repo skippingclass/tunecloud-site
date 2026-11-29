@@ -49,8 +49,8 @@ export const STAGE_VIEWS: StageView[] = [
       ru: 'Каждая строчка — в своём моменте.',
     },
     detail: {
-      en: 'Real TuneCloud recording: Playboi Carti — “Not Real” with cover-matched ambience.',
-      ru: 'Реальная запись TuneCloud: Playboi Carti — «Not Real» с цветами обложки.',
+      en: 'Real TuneCloud recording: bleood — “bite yoh neck” with animated cover art and flowing ambience.',
+      ru: 'Реальная запись TuneCloud: bleood — «bite yoh neck» с анимированной обложкой и живым фоном.',
     },
   },
   {

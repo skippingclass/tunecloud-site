@@ -183,8 +183,8 @@ export function HeroStage({ lang, theme, onOpenLightbox }: HeroStageProps) {
                 <InlineDemo
                   label={
                     lang === 'ru'
-                      ? 'Демо синхронной лирики: Not Real'
-                      : 'Synced lyrics demo: Not Real'
+                      ? 'Демо синхронной лирики: bleood — bite yoh neck'
+                      : 'Synced lyrics demo: bleood — bite yoh neck'
                   }
                   lang={lang}
                   onExpand={openCurrentInLightbox}
