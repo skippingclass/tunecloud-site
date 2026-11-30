@@ -15,16 +15,16 @@ export function LyricsShowcase({ lang, onOpenLightbox }: LyricsShowcaseProps) {
   const footnotes =
     lang === 'ru'
       ? [
-          'Локальные .lrc/.txt и встроенные теги',
-          'lrc.red и LRCLIB с кэшем в PostgreSQL',
-          'Переход к моменту по клику на строку',
-          'Динамические цвета обложки',
+          'Spicy Lyrics API: послоговой bloom и бэк-вокалы',
+          'Точки ожидания на паузах и настройка приоритета сурсов',
+          'Локальные .lrc/.txt, теги, lrc.red и LRCLIB с кэшем в PG',
+          'Анимированные обложки Apple Music и живой фон Kawarp',
         ]
       : [
-          'Local .lrc/.txt & embedded tags',
-          'lrc.red & LRCLIB cached in PostgreSQL',
-          'Click any line to seek instantly',
-          'Cover-matched ambient colors',
+          'Spicy Lyrics API: syllable bloom & animated background vocals',
+          'Interlude waiting dots & per-user source priority controls',
+          'Local .lrc/.txt, tags, lrc.red & LRCLIB cached in PostgreSQL',
+          'Apple Music motion artwork & Kawarp flowing ambience',
         ];
 
   return (
@@ -51,8 +51,8 @@ export function LyricsShowcase({ lang, onOpenLightbox }: LyricsShowcaseProps) {
           </h2>
           <p>
             {lang === 'ru'
-              ? 'Синхронный текст следует за треком в реальном времени. Плавная подсветка, фокус на активной строке и кэш, который отдаётся даже в OpenSubsonic-клиенты.'
-              : 'Real-time synchronized scrolling lyrics with active line focus, click-to-seek, and PostgreSQL caching shared with OpenSubsonic clients.'}
+              ? 'Послоговая синхронизация Spicy Lyrics с анимированными бэк-вокалами, точками на паузах, перемоткой по клику и кэшем, который отдаётся даже в OpenSubsonic-клиенты.'
+              : 'Syllable-level Spicy Lyrics sync with animated background vocals, interlude waiting dots, click-to-seek, and PostgreSQL caching shared with OpenSubsonic clients.'}
           </p>
         </div>
       </Reveal>
@@ -62,8 +62,8 @@ export function LyricsShowcase({ lang, onOpenLightbox }: LyricsShowcaseProps) {
           <InlineDemo
             label={
               lang === 'ru'
-                ? 'bleood — bite yoh neck — демонстрация синхронных текстов и анимированной обложки'
-                : 'Synced lyrics & animated cover demo: bleood — bite yoh neck'
+                ? 'bleood — peeley — демонстрация послоговых текстов Spicy Lyrics и анимированной обложки'
+                : 'Synced Spicy Lyrics & animated cover demo: bleood — peeley'
             }
             lang={lang}
             onExpand={() =>
@@ -71,17 +71,17 @@ export function LyricsShowcase({ lang, onOpenLightbox }: LyricsShowcaseProps) {
                 kind: 'video',
                 src: '/media/lyrics.mp4',
                 poster: '/media/lyrics.webp',
-                title: '«bite yoh neck» · bleood',
+                title: '«peeley» · bleood',
                 caption:
                   lang === 'ru'
-                    ? 'Синхронная лирика, анимированная обложка и живой переливающийся фон.'
-                    : 'Real-time synchronized lyrics, animated artwork, and flowing ambient background.',
+                    ? 'Послоговая лирика Spicy Lyrics, анимированные бэк-вокалы, живая обложка и переливающийся фон.'
+                    : 'Syllable-synced Spicy Lyrics, animated background vocals, motion artwork, and flowing ambience.',
               })
             }
           />
           <div className="cinema-credit">
             <AudioLines size={15} />
-            <span>«bite yoh neck» · bleood</span>
+            <span>«peeley» · bleood</span>
             <span className="cinema-credit-tag">
               {lang === 'ru' ? 'ЗАПИСАНО В TUNECLOUD' : 'CAPTURED IN TUNECLOUD'}
             </span>
