@@ -130,7 +130,7 @@ export const BENTO_CAPABILITIES: BentoItem[] = [
       en: 'A native Rust worker scans folders and computes SHA-256 audio fingerprints so moved or renamed files keep their IDs, playlists, and history. Streams original files bit-for-bit with gapless playback.',
       ru: 'Нативный Rust-хелпер обходит папки и считает SHA-256 аудио-фингерпринты — переименованные файлы сохраняют ID, плейлисты и историю. Аудио отдаётся в исходном качестве с бесшовным воспроизведением.',
     },
-    chips: ['Rust Binary', 'SHA-256 Fingerprints', 'Gapless', 'Zero Transcode'],
+    chips: ['Rust Binary', 'SHA-256 Fingerprints', 'Gapless', 'Optional Transcode'],
   },
   {
     id: 'multidisc',
@@ -312,8 +312,8 @@ export const FAQ_ITEMS: FaqItem[] = [
       ru: 'Как обстоят дела с качеством звука и транскодированием?',
     },
     a: {
-      en: 'TuneCloud serves original source files bit-for-bit over HTTP 206 Range requests for instant seeking. There is no lossy server-side transcoding.',
-      ru: 'Сервер отдаёт исходный файл бит-в-бит с поддержкой HTTP 206 Range для мгновенной перемотки. Серверного транскодирования нет, качество полностью равно оригиналу.',
+      en: 'By default, TuneCloud serves original source files bit-for-bit over HTTP 206 Range requests. When requested by the web player or an OpenSubsonic client, it can also transcode on the fly to Opus, AAC, or MP3.',
+      ru: 'По умолчанию сервер отдаёт исходный файл бит-в-бит с поддержкой HTTP 206 Range. Если клиент (веб-плеер или OpenSubsonic-приложение) запрашивает сжатие, доступно транскодирование на лету в Opus, AAC или MP3.',
     },
   },
   {
