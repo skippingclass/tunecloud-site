@@ -98,13 +98,12 @@ const jsonLd = {
       description:
         'TuneCloud is a self-hosted personal music streaming server with a React web player, synchronized lyrics, Last.fm scrobbling, Rust file scanner, and OpenSubsonic API compatibility.',
       featureList: [
-        'Bit-perfect audio streaming with dual-deck Web Audio gapless transitions (FLAC, Opus, MP3, M4A, Ogg, WAV, AAC, WMA)',
+        'Bit-perfect audio streaming with gapless playback (FLAC, Opus, MP3, M4A, Ogg, WAV, AAC, WMA)',
         'OpenSubsonic 1.16.1 API compatibility (Feishin, Symfonium, Namida, Substreamer)',
-        'Syllable-synchronized lyrics with animated background vocals & interlude dots (Spicy Lyrics API, local .lrc, embedded tags, lrc.red, LRCLIB)',
-        'Apple Music animated covers & Kawarp WebGL artwork ambience',
+        'Time-synchronized lyrics (local .lrc, embedded tags, Spicy Lyrics, lrc.red, LRCLIB)',
         'Built-in Last.fm OAuth scrobbling with PostgreSQL retry queue',
         'Native Rust directory scanner and SHA-256 audio fingerprinting',
-        'Multi-disc albums, punctuation-insensitive search, tag editor, playlists, and installable PWA',
+        'Multi-disc albums, tag editor, playlists, and installable PWA',
       ],
       license: 'https://www.gnu.org/licenses/gpl-3.0.html',
       offers: {

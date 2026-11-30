@@ -15,16 +15,16 @@ export function LyricsShowcase({ lang, onOpenLightbox }: LyricsShowcaseProps) {
   const footnotes =
     lang === 'ru'
       ? [
-          'Spicy Lyrics API: послоговой bloom и бэк-вокалы',
-          'Точки ожидания на паузах и настройка приоритета сурсов',
-          'Локальные .lrc/.txt, теги, lrc.red и LRCLIB с кэшем в PG',
-          'Анимированные обложки Apple Music и живой фон Kawarp',
+          'Локальные .lrc/.txt и встроенные теги',
+          'Spicy Lyrics, lrc.red и LRCLIB',
+          'Переход к моменту по клику на строку',
+          'Динамические цвета и живые обложки',
         ]
       : [
-          'Spicy Lyrics API: syllable bloom & animated background vocals',
-          'Interlude waiting dots & per-user source priority controls',
-          'Local .lrc/.txt, tags, lrc.red & LRCLIB cached in PostgreSQL',
-          'Apple Music motion artwork & Kawarp flowing ambience',
+          'Local .lrc/.txt & embedded tags',
+          'Spicy Lyrics, lrc.red & LRCLIB',
+          'Click any line to seek instantly',
+          'Cover-matched colors & motion artwork',
         ];
 
   return (
@@ -51,8 +51,8 @@ export function LyricsShowcase({ lang, onOpenLightbox }: LyricsShowcaseProps) {
           </h2>
           <p>
             {lang === 'ru'
-              ? 'Послоговая синхронизация Spicy Lyrics с анимированными бэк-вокалами, точками на паузах, перемоткой по клику и кэшем, который отдаётся даже в OpenSubsonic-клиенты.'
-              : 'Syllable-level Spicy Lyrics sync with animated background vocals, interlude waiting dots, click-to-seek, and PostgreSQL caching shared with OpenSubsonic clients.'}
+              ? 'Послоговая синхронизация текста, перемотка по клику на строку и общий кэш, который работает и в OpenSubsonic-клиентах.'
+              : 'Syllable-level synced lyrics, click-to-seek on any line, and a shared cache that works in OpenSubsonic clients too.'}
           </p>
         </div>
       </Reveal>
@@ -62,8 +62,8 @@ export function LyricsShowcase({ lang, onOpenLightbox }: LyricsShowcaseProps) {
           <InlineDemo
             label={
               lang === 'ru'
-                ? 'bleood — peeley — демонстрация послоговых текстов Spicy Lyrics и анимированной обложки'
-                : 'Synced Spicy Lyrics & animated cover demo: bleood — peeley'
+                ? 'bleood — peeley — демонстрация синхронных текстов'
+                : 'Synced lyrics demo: bleood — peeley'
             }
             lang={lang}
             onExpand={() =>
@@ -74,8 +74,8 @@ export function LyricsShowcase({ lang, onOpenLightbox }: LyricsShowcaseProps) {
                 title: '«peeley» · bleood',
                 caption:
                   lang === 'ru'
-                    ? 'Послоговая лирика Spicy Lyrics, анимированные бэк-вокалы, живая обложка и переливающийся фон.'
-                    : 'Syllable-synced Spicy Lyrics, animated background vocals, motion artwork, and flowing ambience.',
+                    ? 'Послоговая синхронная лирика и анимированная обложка в плеере TuneCloud.'
+                    : 'Syllable-synced lyrics and animated artwork in TuneCloud.',
               })
             }
           />
