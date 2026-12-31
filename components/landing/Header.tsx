@@ -13,7 +13,7 @@ interface HeaderProps {
   onSelectTheme: (id: string) => void;
 }
 
-const SECTION_IDS = ['features', 'player', 'lyrics', 'infrastructure', 'start', 'faq'];
+const SECTION_IDS = ['features', 'player', 'lyrics', 'android', 'infrastructure', 'start', 'faq'];
 
 export function Header({ lang, onSwitchLang, theme, onSelectTheme }: HeaderProps) {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -64,6 +64,7 @@ export function Header({ lang, onSwitchLang, theme, onSelectTheme }: HeaderProps
   const navLinks = [
     { id: 'player', name: lang === 'ru' ? 'Плеер' : 'Player', href: '#player' },
     { id: 'features', name: lang === 'ru' ? 'Возможности' : 'Features', href: '#features' },
+    { id: 'android', name: 'Android', href: '#android' },
     { id: 'infrastructure', name: 'DevOps', href: '#infrastructure' },
     { id: 'start', name: lang === 'ru' ? 'Запуск' : 'Quickstart', href: '#start' },
     { id: 'faq', name: lang === 'ru' ? 'Вопросы' : 'FAQ', href: '#faq' },

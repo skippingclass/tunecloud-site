@@ -1,7 +1,7 @@
 'use client';
 
-import { ArrowUpRight, Headphones, Server } from 'lucide-react';
-import { GITOPS_URL, REPO_URL, type Lang } from '@/lib/i18n';
+import { ArrowUpRight, Headphones, Server, Smartphone } from 'lucide-react';
+import { ANDROID_REPO_URL, GITOPS_URL, REPO_URL, type Lang } from '@/lib/i18n';
 import { BrandLogo, GitHubIcon } from './Icons';
 import { Reveal } from './Reveal';
 
@@ -46,6 +46,11 @@ export function Footer({ lang }: FooterProps) {
                 <span>{lang === 'ru' ? 'Забрать на GitHub' : 'View on GitHub'}</span>
                 <ArrowUpRight size={16} />
               </a>
+              <a className="button button-ghost" href={ANDROID_REPO_URL} target="_blank" rel="noreferrer">
+                <Smartphone size={15} />
+                <span>{lang === 'ru' ? 'Android-приложение' : 'Android App'}</span>
+                <ArrowUpRight size={16} />
+              </a>
               <a className="button button-ghost" href={GITOPS_URL} target="_blank" rel="noreferrer">
                 <Server size={15} />
                 <span>{lang === 'ru' ? 'GitOps-инфраструктура' : 'GitOps Charts'}</span>
@@ -68,6 +73,9 @@ export function Footer({ lang }: FooterProps) {
           <div className="footer-links">
             <a href={REPO_URL} target="_blank" rel="noreferrer">
               {lang === 'ru' ? 'Исходный код' : 'Source code'} <ArrowUpRight size={13} />
+            </a>
+            <a href={ANDROID_REPO_URL} target="_blank" rel="noreferrer">
+              Android <ArrowUpRight size={13} />
             </a>
             <a href={GITOPS_URL} target="_blank" rel="noreferrer">
               GitOps <ArrowUpRight size={13} />

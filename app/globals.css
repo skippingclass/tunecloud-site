@@ -1525,12 +1525,14 @@ h1 span {
 
 .phone-tabs {
   display: inline-flex;
+  flex-wrap: wrap;
   gap: 4px;
   margin-top: 26px;
   padding: 4px;
   border: 1px solid var(--line-strong);
   border-radius: 10px;
   background: rgb(255 255 255 / 0.03);
+  max-width: 100%;
 }
 
 .phone-tabs button {
@@ -1573,6 +1575,13 @@ h1 span {
 
 .connection-tags svg {
   color: var(--accent);
+}
+
+.mobile-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
 }
 
 .client-pills {

@@ -1,6 +1,7 @@
 export type Lang = 'en' | 'ru';
 
 export const REPO_URL = 'https://github.com/skippingclass/TuneCloud';
+export const ANDROID_REPO_URL = 'https://github.com/skippingclass/TuneCloud-Android';
 export const GITOPS_URL = 'https://github.com/skippingclass/TuneCloud-GitOps';
 
 export const META_TITLES: Record<Lang, string> = {
@@ -9,8 +10,8 @@ export const META_TITLES: Record<Lang, string> = {
 };
 
 export const META_DESCRIPTIONS: Record<Lang, string> = {
-  en: 'Self-hosted personal music streaming server with React web player, synchronized lyrics, Last.fm scrobbling, Rust scanner, and OpenSubsonic API.',
-  ru: 'TuneCloud (Танклауд) — self-hosted музыкальный сервер для твоей коллекции. Веб-плеер, синхронная лирика, Last.fm, Rust-сканер и OpenSubsonic API.',
+  en: 'Self-hosted personal music streaming server with React web player, native Android app (Material 3 Expressive & Media3), synchronized lyrics, Last.fm scrobbling, Rust scanner, and OpenSubsonic API.',
+  ru: 'TuneCloud (Танклауд) — self-hosted музыкальный сервер для твоей коллекции. Веб-плеер, нативное Android-приложение, синхронная лирика, Last.fm, Rust-сканер и OpenSubsonic API.',
 };
 
 export interface StageView {
@@ -158,10 +159,10 @@ export const BENTO_CAPABILITIES: BentoItem[] = [
   },
   {
     id: 'pwa-multiuser',
-    title: { en: 'Multi-User & Installable PWA', ru: 'Мультиаккаунт и PWA' },
+    title: { en: 'Native Android, PWA & Multi-User', ru: 'Android-приложение, PWA и аккаунты' },
     text: {
-      en: 'Isolated accounts with admin controls, sleep timer, session restore, and one-click PWA install on desktop, iOS, and Android.',
-      ru: 'Отдельные аккаунты с ролью админа, таймер сна, восстановление позиции и установка как PWA на ПК и телефон.',
+      en: 'Dedicated native Android app (Material 3 Expressive + Media3) with 120fps lyrics, animated covers, and OTA updates — plus isolated accounts and one-click PWA install.',
+      ru: 'Нативное Android-приложение (Material 3 Expressive + Media3) со 120fps лирикой, анимированными обложками и OTA-обновлениями — плюс отдельные аккаунты и PWA.',
     },
   },
 ];
@@ -318,12 +319,12 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
   {
     q: {
-      en: 'Which desktop and mobile Subsonic apps work with TuneCloud?',
-      ru: 'Какие Subsonic-клиенты работают с TuneCloud?',
+      en: 'Is there an official mobile app, and which Subsonic clients work?',
+      ru: 'Есть ли мобильное приложение и какие Subsonic-клиенты поддерживаются?',
     },
     a: {
-      en: 'TuneCloud implements OpenSubsonic 1.16.1 and works with clients like Feishin, Symfonium, Namida, Substreamer, and Amperfy — sharing the same URL, credentials, playlists, favorites, and cached lyrics.',
-      ru: 'TuneCloud поддерживает OpenSubsonic 1.16.1 и работает с Feishin, Symfonium, Namida, Substreamer и Amperfy — по тому же адресу и аккаунту, с общими плейлистами, избранным и кэшем лирики.',
+      en: 'Yes — TuneCloud Android is a native Jetpack Compose + Material 3 Expressive + Media3 app with 120fps syllable lyrics, Apple Music animated covers, drag-to-reorder queue, transcoding, and built-in GitHub Releases OTA updates. TuneCloud also implements OpenSubsonic 1.16.1 for Feishin, Symfonium, Namida, Substreamer, and Amperfy.',
+      ru: 'Да — есть нативное приложение TuneCloud Android на Jetpack Compose, Material 3 Expressive и Media3 со 120fps послоговой лирикой, анимированными обложками Apple Music, очередью, транскодингом и OTA-обновлениями из GitHub Releases. Также поддерживается OpenSubsonic 1.16.1 (Feishin, Symfonium, Namida, Substreamer, Amperfy).',
     },
   },
   {
@@ -342,8 +343,8 @@ export const FAQ_ITEMS: FaqItem[] = [
       ru: 'Исходный код полностью открыт?',
     },
     a: {
-      en: 'Yes. Both frontend, Fastify backend, Rust scanner helper, and Helm GitOps charts are open source under GPL v3.0 on GitHub.',
-      ru: 'Да. Весь код — React-клиент, бэкенд на Fastify, Rust-сканер и Helm-чарты — открыт на GitHub под лицензией GPL v3.0.',
+      en: 'Yes. The React web client, Fastify backend, Rust scanner, native Android app, and Helm GitOps charts are all open source under GPL v3.0 on GitHub.',
+      ru: 'Да. Весь код — React-клиент, бэкенд на Fastify, Rust-сканер, нативное Android-приложение и Helm-чарты — открыт на GitHub под лицензией GPL v3.0.',
     },
   },
 ];
