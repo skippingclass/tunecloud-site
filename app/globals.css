@@ -1630,7 +1630,9 @@ h1 span {
   transform: translateY(52px);
 }
 
-.phone-frame img {
+.phone-frame img,
+.phone-frame video {
+  display: block;
   width: 100%;
   border-radius: 32px 32px 0 0;
 }

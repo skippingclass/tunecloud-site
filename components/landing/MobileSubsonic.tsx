@@ -154,13 +154,27 @@ export function MobileSubsonic({ lang }: MobileSubsonicProps) {
         <Reveal delay={100} className="phone-scene">
           <div className="phone-glow" aria-hidden="true" />
           <div className="phone-frame">
-            <img
-              key={phone}
-              className="phone-screen-enter"
-              src={activePhone.src}
-              alt={activePhone.alt[lang]}
-              loading="lazy"
-            />
+            {phone === 'android' ? (
+              <video
+                key="android-video"
+                className="phone-screen-enter"
+                src="/media/android-demo.mp4"
+                poster={activePhone.src}
+                aria-label={activePhone.alt[lang]}
+                autoPlay
+                loop
+                muted
+                playsInline
+              />
+            ) : (
+              <img
+                key={phone}
+                className="phone-screen-enter"
+                src={activePhone.src}
+                alt={activePhone.alt[lang]}
+                loading="lazy"
+              />
+            )}
           </div>
           <span className="phone-side-label">{activePhone.sideLabel}</span>
         </Reveal>
