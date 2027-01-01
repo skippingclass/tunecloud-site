@@ -1,7 +1,7 @@
 export type Lang = 'en' | 'ru';
 
 export const REPO_URL = 'https://github.com/skippingclass/TuneCloud';
-export const ANDROID_REPO_URL = 'https://github.com/skippingclass/TuneCloud-Android';
+export const ANDROID_REPO_URL = 'https://github.com/skippingclass/TuneCloud-App';
 export const GITOPS_URL = 'https://github.com/skippingclass/TuneCloud-GitOps';
 
 export const META_TITLES: Record<Lang, string> = {
